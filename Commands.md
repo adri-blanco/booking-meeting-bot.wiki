@@ -13,7 +13,7 @@ We will make this bot work with slash commands. Here is the documentation and de
 
 ### Extend current meeting
 **Command:** /extend [minutes]  
-**Short description** Extend the current meeting some minutes  
+**Short description:** Extend the current meeting some minutes  
 **Description:** If the user are in a meeting, extend the end time the number provided or 15 minutes. Remember to [modify the reminder](https://api.slack.com/messaging/scheduling) of the end of the meeting. If the user are not in a meeting, show the following error message.
 _It seems that your are not the owner of a meeting right now. Talk with him/her to extend_
 If there is another meeting in that room in the next extensions, show an error message with the following template.
