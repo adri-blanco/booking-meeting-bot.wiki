@@ -19,6 +19,11 @@ _It seems that your are not the owner of a meeting right now. Talk with him/her 
 If there is another meeting in that room in the next extensions, show an error message with the following template.
 _Sorry, but the meeting room will be ocuppy by {User of the next meeting} at {hour of the meeting}_
 
+### End current meeting
+**Command:** /end  
+**Short Description:** End your current meeting  
+**Description:** 
+
 ### List your meetings
 **Command:** /list  
 **Short Description:** List all your scheduled meetings  
