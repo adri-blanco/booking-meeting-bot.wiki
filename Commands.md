@@ -2,7 +2,7 @@ We will make this bot work with slash commands. Here is the documentation and de
 
 ### Book a meeting
 **Command:** /book  
-**Short Description:** Book a new meeting  
+**Short Description:** Reserve a meeting room  
 **Description:** In a modal message with the following [blocks](https://api.slack.com/reference/block-kit/blocks):
 * An input text for the title
 * A date picker for the day
@@ -21,7 +21,7 @@ _Sorry, but the meeting room will be ocuppy by {User of the next meeting} at {ho
 
 ### End current meeting
 **Command:** /end  
-**Short Description:** End your current meeting  
+**Short Description:** Finish your current meeting  
 **Description:** 
 
 ### List your meetings
@@ -33,10 +33,3 @@ _Sorry, but the meeting room will be ocuppy by {User of the next meeting} at {ho
 **Command:** /listRooms  
 **Short Description:** List all the meeting rooms and availability right now  
 **Description:** Show the whole rooms of your workplace with their name, floor location and if it's available or not.
-
-### Remove a meeting
-**Command:** /remove  
-**Short Description:** Remove one of your meetings  
-**Description:** A block of type [selector](https://api.slack.com/reference/block-kit/block-elements#select) appear with the first meeting selected. Each row of the selector should be like the following template:  
-`{Meeting name} ({room} {start})`  
-Also, two buttons appear to confirm or cancel the action.
